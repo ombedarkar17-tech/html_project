@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "gym_membership/gym_membership/wsgi.py",
+      "src": "C:/Users/Omkar/OneDrive/Desktop/gym_management/html_project/gym_membership/gym_membership/wsgi.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "gym_membership/gym_membership/wsgi.py"
+      "dest": "C:/Users/Omkar/OneDrive/Desktop/gym_management/html_project/gym_membership/gym_membership/wsgi.py"
     }
   ]
 }
