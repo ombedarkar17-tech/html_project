@@ -1,4 +1,0 @@
-.venv/
-__pycache__/
-*.py[cod]
-gym_membership/db.sqlite3
